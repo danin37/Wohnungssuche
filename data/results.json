@@ -1,7 +1,7 @@
 {
   "ohne-makler.net::338364": {
     "baujahr": null,
-    "bild_url": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvT00vMzM4MzY0L2R0Zmp3azhu?sig=SMZaAGeh9hBzCzTJ3-f7rRoHBJtZWFs8Rh6KNOilyKE&exp=1797483248",
+    "bild_url": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvT00vMzM4MzY0L2R0Zmp3azhu?sig=-cIcFD-E06_FQYNKtITwCWaZ-za6IAW9qUfkTevIXi4&exp=1797554464",
     "energieeffizienzklasse": null,
     "erstmals_gesehen": "2026-11-27",
     "flaeche_qm": 71.0,
@@ -23,11 +23,11 @@
       "Energieeffizienzklasse unbekannt"
     ],
     "zimmer": 3.0,
-    "zuletzt_gesehen": "2026-12-16"
+    "zuletzt_gesehen": "2026-12-17"
   },
   "ohne-makler.net::350567": {
     "baujahr": null,
-    "bild_url": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvT00vMzUwNTY3L2xyZms5NzJs?sig=kPUd5JWQdM7eh47EVOlNQ-GfzZRyHVQiTtX-9oh0C5o&exp=1797483252",
+    "bild_url": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvT00vMzUwNTY3L2xyZms5NzJs?sig=zZjKP3D95fKeNqbSQWFWHnSz-M5ebl0gWoRTIKUWUfE&exp=1797554468",
     "energieeffizienzklasse": null,
     "erstmals_gesehen": "2026-11-29",
     "flaeche_qm": 65.0,
@@ -49,11 +49,11 @@
       "Energieeffizienzklasse unbekannt"
     ],
     "zimmer": 2.0,
-    "zuletzt_gesehen": "2026-12-16"
+    "zuletzt_gesehen": "2026-12-17"
   },
   "ohne-makler.net::473134": {
     "baujahr": null,
-    "bild_url": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvT00vNDczMTM0L2c1b3dzeW5t?sig=UnMpf8nBpJ-zGYDSmhzuOxr8ausTXIrBxdQCUR4l2f4&exp=1797483248",
+    "bild_url": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvT00vNDczMTM0L2c1b3dzeW5t?sig=BmBoEal-HWH7Me8fyGC9wj4M0EzNK8Ir8ajv7WaGte8&exp=1797554464",
     "energieeffizienzklasse": null,
     "erstmals_gesehen": "2026-11-22",
     "flaeche_qm": 65.0,
@@ -75,11 +75,11 @@
       "Energieeffizienzklasse unbekannt"
     ],
     "zimmer": 2.0,
-    "zuletzt_gesehen": "2026-12-16"
+    "zuletzt_gesehen": "2026-12-17"
   },
   "ohne-makler.net::482210": {
     "baujahr": null,
-    "bild_url": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvT00vNDgyMjEwL2lrY3BvcDdo?sig=sdC4A_hptIpht0bigkkIEWocGpz3XEZc1rQtpinJM3o&exp=1797483248",
+    "bild_url": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvT00vNDgyMjEwL2lrY3BvcDdo?sig=AH02AaJEh4yf-r3oNikw5xoRWT-H4XBk2UJHS8LYOSI&exp=1797554464",
     "energieeffizienzklasse": null,
     "erstmals_gesehen": "2026-11-10",
     "flaeche_qm": 70.15,
@@ -101,6 +101,6 @@
       "Energieeffizienzklasse unbekannt"
     ],
     "zimmer": 2.0,
-    "zuletzt_gesehen": "2026-12-16"
+    "zuletzt_gesehen": "2026-12-17"
   }
 }
