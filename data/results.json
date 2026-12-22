@@ -1,7 +1,7 @@
 {
   "ohne-makler.net::338364": {
     "baujahr": null,
-    "bild_url": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvT00vMzM4MzY0L2R0Zmp3azhu?sig=GJCm2H2h-bY6e_ndkuHnd8jXuZwJBqsdnSBr4pMsS4c&exp=1797907263",
+    "bild_url": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvT00vMzM4MzY0L2R0Zmp3azhu?sig=WslJ1IvHO7A3ZZN8Fp-e4jRb52oOzPHePXek8ppJ2Ys&exp=1797990249",
     "energieeffizienzklasse": null,
     "erstmals_gesehen": "2026-11-27",
     "flaeche_qm": 71.0,
@@ -23,11 +23,11 @@
       "Energieeffizienzklasse unbekannt"
     ],
     "zimmer": 3.0,
-    "zuletzt_gesehen": "2026-12-21"
+    "zuletzt_gesehen": "2026-12-22"
   },
   "ohne-makler.net::350567": {
     "baujahr": null,
-    "bild_url": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvT00vMzUwNTY3L2xyZms5NzJs?sig=_UIvIcV6uE7HsSwAr7V3DAR_4a-pz68QakJRejuMzJI&exp=1797907267",
+    "bild_url": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvT00vMzUwNTY3L2xyZms5NzJs?sig=50vmJo-_wRKUNkyro7ez7QYjM37JtAuJq17X61cL_Sc&exp=1797990253",
     "energieeffizienzklasse": null,
     "erstmals_gesehen": "2026-11-29",
     "flaeche_qm": 65.0,
@@ -49,37 +49,11 @@
       "Energieeffizienzklasse unbekannt"
     ],
     "zimmer": 2.0,
-    "zuletzt_gesehen": "2026-12-21"
-  },
-  "ohne-makler.net::473134": {
-    "baujahr": null,
-    "bild_url": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvT00vNDczMTM0L2c1b3dzeW5t?sig=54qyKk45MT90VS_-UbZs5S7JwgxkhaiuAyN3YNnhzqE&exp=1797907263",
-    "energieeffizienzklasse": null,
-    "erstmals_gesehen": "2026-11-22",
-    "flaeche_qm": 65.0,
-    "kaufpreis": 299000.0,
-    "objekttyp": "Wohnung",
-    "ort": "Augsburg",
-    "ortsteil": "Göggingen",
-    "plz": "86159",
-    "preisaenderung": null,
-    "quelle": "ohne-makler.net",
-    "quelle_id": "473134",
-    "status": [
-      "unveraendert"
-    ],
-    "titel": "Penthaus Antonsviertel 65qm, freie Sicht, unabhängige Wärmepumpen / Pelletsheizung",
-    "url": "https://www.ohne-makler.net/immobilie/473134/",
-    "warnungen": [
-      "Baujahr unbekannt",
-      "Energieeffizienzklasse unbekannt"
-    ],
-    "zimmer": 2.0,
-    "zuletzt_gesehen": "2026-12-21"
+    "zuletzt_gesehen": "2026-12-22"
   },
   "ohne-makler.net::482210": {
     "baujahr": null,
-    "bild_url": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvT00vNDgyMjEwL2lrY3BvcDdo?sig=9caHB-9uiQueLxzx0olEgAxcZVEY0C81q89MlGC6eSY&exp=1797907263",
+    "bild_url": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvT00vNDgyMjEwL2lrY3BvcDdo?sig=WrhBHMi9lBfFnxFbSShCIuxD2b_JbuXK0XUtATKBLTo&exp=1797990249",
     "energieeffizienzklasse": null,
     "erstmals_gesehen": "2026-11-10",
     "flaeche_qm": 70.15,
@@ -101,6 +75,6 @@
       "Energieeffizienzklasse unbekannt"
     ],
     "zimmer": 2.0,
-    "zuletzt_gesehen": "2026-12-21"
+    "zuletzt_gesehen": "2026-12-22"
   }
 }
