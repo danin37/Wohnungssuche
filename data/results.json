@@ -1,7 +1,7 @@
 {
   "ohne-makler.net::350567": {
     "baujahr": null,
-    "bild_url": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvT00vMzUwNTY3L2xyZms5NzJs?sig=xZr2u8mGnSU_779ZMbSZxvMZmvg4LP8I_Tay2QM1Te0&exp=1798075521",
+    "bild_url": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvT00vMzUwNTY3L2xyZms5NzJs?sig=8kwLTixElY3QttWVuiGngSdo_qc-6X0FC329PAk2oZ8&exp=1798162324",
     "energieeffizienzklasse": null,
     "erstmals_gesehen": "2026-11-29",
     "flaeche_qm": 65.0,
@@ -23,11 +23,11 @@
       "Energieeffizienzklasse unbekannt"
     ],
     "zimmer": 2.0,
-    "zuletzt_gesehen": "2026-12-23"
+    "zuletzt_gesehen": "2026-12-24"
   },
   "ohne-makler.net::437870": {
     "baujahr": null,
-    "bild_url": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvT00vNDM3ODcwL28xazF5dnRq?sig=6dLI7P40GpqVmg4aUQZIBlT6Igvre3ygg8oJRbJuOS4&exp=1798075517",
+    "bild_url": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvT00vNDM3ODcwL28xazF5dnRq?sig=Hchrauq2Kqoz8hub8iSjp8Y1Fs7BzxxLXXSkCRMSFbg&exp=1798162320",
     "energieeffizienzklasse": null,
     "erstmals_gesehen": "2026-12-23",
     "flaeche_qm": 48.0,
@@ -40,7 +40,7 @@
     "quelle": "ohne-makler.net",
     "quelle_id": "437870",
     "status": [
-      "neu"
+      "unveraendert"
     ],
     "titel": "Charmante 2,5 ZKB Wohnung im Stadtjägerviertel",
     "url": "https://www.ohne-makler.net/immobilie/437870/",
@@ -49,11 +49,11 @@
       "Energieeffizienzklasse unbekannt"
     ],
     "zimmer": 2.5,
-    "zuletzt_gesehen": "2026-12-23"
+    "zuletzt_gesehen": "2026-12-24"
   },
   "ohne-makler.net::482210": {
     "baujahr": null,
-    "bild_url": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvT00vNDgyMjEwL2lrY3BvcDdo?sig=xEIx3CgzQRUWuCpJdhrDoj8OoIAoAzFrf_F1sgB9FS0&exp=1798075517",
+    "bild_url": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvT00vNDgyMjEwL2lrY3BvcDdo?sig=ufbfCAiWQ39XrH4DzWnR6PFl9pw5XeOBN_VdOFpXJFw&exp=1798162320",
     "energieeffizienzklasse": null,
     "erstmals_gesehen": "2026-11-10",
     "flaeche_qm": 70.15,
@@ -75,6 +75,6 @@
       "Energieeffizienzklasse unbekannt"
     ],
     "zimmer": 2.0,
-    "zuletzt_gesehen": "2026-12-23"
+    "zuletzt_gesehen": "2026-12-24"
   }
 }
