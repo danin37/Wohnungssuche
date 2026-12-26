@@ -1,7 +1,7 @@
 {
   "ohne-makler.net::350567": {
     "baujahr": null,
-    "bild_url": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvT00vMzUwNTY3L2xyZms5NzJs?sig=Rin47Z21TAj-JGRLXxlWFnmfFY7tXXqvmPbyguS_DSw&exp=1798248176",
+    "bild_url": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvT00vMzUwNTY3L2xyZms5NzJs?sig=UojjsbeJ7rylc1RB9JHhbnXfXlgem8gp0m9ycVJRVCc&exp=1798332112",
     "energieeffizienzklasse": null,
     "erstmals_gesehen": "2026-11-29",
     "flaeche_qm": 65.0,
@@ -23,11 +23,11 @@
       "Energieeffizienzklasse unbekannt"
     ],
     "zimmer": 2.0,
-    "zuletzt_gesehen": "2026-12-25"
+    "zuletzt_gesehen": "2026-12-26"
   },
   "ohne-makler.net::437870": {
     "baujahr": null,
-    "bild_url": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvT00vNDM3ODcwL28xazF5dnRq?sig=6QzY8z7IYEGz8wI4EqoJ5xDA94aWEAyXz40RYPUFxfM&exp=1798248171",
+    "bild_url": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvT00vNDM3ODcwL28xazF5dnRq?sig=ftaFoiF6bDmRy63mHvCqVrhiGPR1_5mZcyY-In9OuqU&exp=1798332109",
     "energieeffizienzklasse": null,
     "erstmals_gesehen": "2026-12-23",
     "flaeche_qm": 48.0,
@@ -49,11 +49,11 @@
       "Energieeffizienzklasse unbekannt"
     ],
     "zimmer": 2.5,
-    "zuletzt_gesehen": "2026-12-25"
+    "zuletzt_gesehen": "2026-12-26"
   },
   "ohne-makler.net::482210": {
     "baujahr": null,
-    "bild_url": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvT00vNDgyMjEwL2lrY3BvcDdo?sig=5eTDHpNatqUCKtYToDQBQfEEeDLGcrQ3H5D5fUWndQ4&exp=1798248172",
+    "bild_url": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvT00vNDgyMjEwL2lrY3BvcDdo?sig=i4agihpuYZXx4pP97Sg0kXMbvSovJYfKpWoeOZ90_PM&exp=1798332109",
     "energieeffizienzklasse": null,
     "erstmals_gesehen": "2026-11-10",
     "flaeche_qm": 70.15,
@@ -75,6 +75,6 @@
       "Energieeffizienzklasse unbekannt"
     ],
     "zimmer": 2.0,
-    "zuletzt_gesehen": "2026-12-25"
+    "zuletzt_gesehen": "2026-12-26"
   }
 }
