@@ -1,7 +1,7 @@
 {
   "ohne-makler.net::437870": {
     "baujahr": null,
-    "bild_url": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvT00vNDM3ODcwL28xazF5dnRq?sig=_8I0kitsel6CwbU4TZ0gD_Ph4qM1kDRRtc3pGjXS-iA&exp=1798598758",
+    "bild_url": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvT00vNDM3ODcwL28xazF5dnRq?sig=GfWOK7wCTnkW7AavElqdJOe61sjqRsAERbBw73d7qYk&exp=1798682046",
     "energieeffizienzklasse": null,
     "erstmals_gesehen": "2026-12-23",
     "flaeche_qm": 48.0,
@@ -23,11 +23,11 @@
       "Energieeffizienzklasse unbekannt"
     ],
     "zimmer": 2.5,
-    "zuletzt_gesehen": "2026-12-29"
+    "zuletzt_gesehen": "2026-12-30"
   },
   "ohne-makler.net::482210": {
     "baujahr": null,
-    "bild_url": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvT00vNDgyMjEwL2lrY3BvcDdo?sig=26Q11mPonz6zGiCQAJ7YivFgrjLM8jz7QHVb0ZDz-MQ&exp=1798598758",
+    "bild_url": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvT00vNDgyMjEwL2lrY3BvcDdo?sig=Erbnyt6qU6b1dR_HHCoSHUVntOMrA1xSB6X7a2xHL0A&exp=1798682047",
     "energieeffizienzklasse": null,
     "erstmals_gesehen": "2026-11-10",
     "flaeche_qm": 70.15,
@@ -49,11 +49,11 @@
       "Energieeffizienzklasse unbekannt"
     ],
     "zimmer": 2.0,
-    "zuletzt_gesehen": "2026-12-29"
+    "zuletzt_gesehen": "2026-12-30"
   },
   "ohne-makler.net::487605": {
     "baujahr": null,
-    "bild_url": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvT00vNDg3NjA1L2Vnd255dTYx?sig=8X0vxk3wZ-f3biyK3nzOp2_AYjBJk7-RuBwFCWVQhW8&exp=1798598762",
+    "bild_url": "https://media.ohne-makler.net/rs:fill:488:288/q:90/czM6Ly9vbS1saXN0aW5ncy91cGxvYWQvcGljdHVyZXMvT00vNDg3NjA1L2Vnd255dTYx?sig=E002kIggF8keHaxAz4CkucwmK8Opr-BW7vWNN68QsIw&exp=1798682050",
     "energieeffizienzklasse": null,
     "erstmals_gesehen": "2026-12-29",
     "flaeche_qm": 66.27,
@@ -66,7 +66,7 @@
     "quelle": "ohne-makler.net",
     "quelle_id": "487605",
     "status": [
-      "neu"
+      "unveraendert"
     ],
     "titel": "Provisionsfrei zur Eigennutzung - Sonniges Zuhause mit Südbalkon - 2-Zimmer-Wohnung",
     "url": "https://www.ohne-makler.net/immobilie/487605/",
@@ -75,6 +75,6 @@
       "Energieeffizienzklasse unbekannt"
     ],
     "zimmer": 2.0,
-    "zuletzt_gesehen": "2026-12-29"
+    "zuletzt_gesehen": "2026-12-30"
   }
 }
